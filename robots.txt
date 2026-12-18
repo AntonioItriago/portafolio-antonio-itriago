@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://antonioitriago.github.io/portafolio-antonio-itriago/sitemap.xml
